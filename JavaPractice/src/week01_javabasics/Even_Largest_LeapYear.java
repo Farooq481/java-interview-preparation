@@ -2,7 +2,7 @@ package week01_javabasics;
 
 public class Even_Largest_LeapYear {
 	
-	// Even or odd
+	// Even or odd program
 	
 	public static void main(String[]args)
 	{
